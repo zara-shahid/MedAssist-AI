@@ -14,7 +14,7 @@ if not exist .env (
 )
 
 echo [1/2] Starting Backend API (FastAPI)...
-start "MedAssist Backend" cmd /k "cd backend && py -m uvicorn main:app --reload --host 127.0.0.1 --port 8000"
+start "MedAssist Backend" cmd /k "cd backend && python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000"
 echo [OK] Backend starting on http://localhost:8000
 echo.
 
